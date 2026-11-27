@@ -1,0 +1,15 @@
+name = "cover56"
+version = "0.1.0"
+defaultTargets = ["Cover56"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "CoveringDesigns"
+
+[[lean_lib]]
+name = "Cover56"
+roots = ["Cover56", "Cover56Upper", "Cover56Saturation", "Cover56Rank", "Cover56Low", "Cover56Gram", "Cover56Corank3", "Cover56Corank4", "Cover56Covariance", "Cover56Arithmetic", "Cover56Corank5Data", "Cover56Corank5"]
