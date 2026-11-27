@@ -1,5 +1,8 @@
 # The covering number C(56, 29, 3)
 
+[![Verification](https://github.com/CarbonKryptonide/cover56-lean4/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CarbonKryptonide/cover56-lean4/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/github/1474391393.svg)](https://doi.org/10.5281/zenodo.24588166)
+
 ```math
 C(56,29,3)=14.
 ```
@@ -55,9 +58,9 @@ RR^{\mathsf{T}}=A+3J,\qquad
 z^{\mathsf{T}}Az=\sum_{x\lt y} E_{xy}(z_x+z_y)^2+\sum_x\delta_x z_x^2.
 ```
 
-Each nonzero kernel component uses at least two zero-deficit vertices. Kernel vectors are orthogonal to the all-ones vector, so the rank bound is $`|L|+p\le 2\operatorname{rank}R`$, where $p$ counts positive deficits. At most twelve blocks would give at least 44 low points, exceeding twice the rank bound of twelve. This excludes deduplication to twelve or fewer blocks.
+Each nonzero kernel component uses at least two zero-deficit vertices. Kernel vectors are orthogonal to the all-ones vector, so the rank bound is $`|L|+p\le 2\,\mathrm{rank}\,R`$, where $p$ counts positive deficits. At most twelve blocks would give at least 44 low points, exceeding twice the rank bound of twelve. This excludes deduplication to twelve or fewer blocks.
 
-For thirteen blocks, put $`u=13-\operatorname{rank}R`$. Centering the rows preserves their rank and annihilates the all-ones vector, giving $`u\ge1`$ and $`p+2u+\eta\le11`$. Let $F$ be the high points of degree seven that meet every low row in exactly three blocks. Charging each omitted high point to degree excess or pair excess gives $`|F|\ge41-2\eta-3p`$. Their incidence rows lie in an affine space of dimension at most $u-1$. A set of $g$ equal degree-seven rows satisfies $`3(56-g)\le7(29-g)`$, so $g\le8$.
+For thirteen blocks, put $`u=13-\mathrm{rank}\,R`$. Centering the rows preserves their rank and annihilates the all-ones vector, giving $`u\ge1`$ and $`p+2u+\eta\le11`$. Let $F$ be the high points of degree seven that meet every low row in exactly three blocks. Charging each omitted high point to degree excess or pair excess gives $`|F|\ge41-2\eta-3p`$. Their incidence rows lie in an affine space of dimension at most $u-1$. A set of $g$ equal degree-seven rows satisfies $`3(56-g)\le7(29-g)`$, so $g\le8$.
 
 In dimension at most two, a block covering an affine basis covers the whole set. In dimension three with no common block, there are exactly four possible supports. To see this, choose four affine basis rows and, for each omitted row, a block through the other three. Restricting a binary affine combination to those block columns forces each of its affine coefficients to be zero or one. Their sum is one, so the combination is a basis row. The finite audit leaves the following cases.
 
@@ -71,7 +74,7 @@ In dimension at most two, a block covering an affine basis covers the whole set.
 
 In corank three at least 26 points use four distinct supports, as one support can occur at most eight times. In affine coordinates their distinct supports are the four corners of the square. Each column is constant or has two ones, and opposite corners share only the $c$ constant-one columns. Their pair multiplicity gives $3\le c\le7$. The four equal support sizes give $c-1$ constant-zero columns. Every low row uses equally many constant-zero and constant-one columns, as it meets every corner in exactly three places. The constant-zero columns require at least $`(c-1)(29-(41-\eta-|F|))\ge28`$ low incidences, while the constant-one columns allow at most $`c(29-|F|)\le21`$.
 
-In corank four the rank budget is tight and yields nine distinct low supports with intersections three. The 32 normal high points give four supports of size eight each. One such fibre has exactly three units of external pair excess per point, so meeting a different eight-point fibre in more than three blocks is impossible. Choose nine low and four high supports. Their row Gram matrix is $`G=\operatorname{diag}(d-3)+3J`$, with nine entries of $d$ equal to six and four equal to seven. It is positive definite, so the rows form a basis. Solving the rational system $Ga=d$ gives the all-ones vector squared length $`d^{\mathsf{T}}a=166/13`$. Its squared length is 13.
+In corank four the rank budget is tight and yields nine distinct low supports with intersections three. The 32 normal high points give four supports of size eight each. One such fibre has exactly three units of external pair excess per point, so meeting a different eight-point fibre in more than three blocks is impossible. Choose nine low and four high supports. Their row Gram matrix is $`G=\mathrm{diag}(d-3)+3J`$, with nine entries of $d$ equal to six and four equal to seven. It is positive definite, so the rows form a basis. Solving the rational system $Ga=d$ gives the all-ones vector squared length $`d^{\mathsf{T}}a=166/13`$. Its squared length is 13.
 
 ### Corank five
 
